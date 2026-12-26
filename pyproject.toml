@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aibuy-mcp"
+version = "1.2.0"
+description = "AIBuy MCP Server & Client Kit: real-time AI subscription price comparison, API relay benchmarks, AI tools search, and anti-scam verification."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "AIBuy", email = "support@aibuy.top" }]
+keywords = ["mcp", "mcp-server", "fastmcp", "ai-pricing", "chatgpt", "claude", "cursor", "gemini", "anti-scam"]
+dependencies = [
+    "mcp>=1.2.0",
+]
+
+[project.optional-dependencies]
+audit = ["cryptography>=42.0.0"]
+
+[project.urls]
+Homepage = "https://mcp.aibuy.top"
+Documentation = "https://mcp.aibuy.top/download"
+Repository = "https://github.com/LaoSun0720/aibuy-mcp-client"
+Dataset = "https://github.com/LaoSun0720/AI-Price-And-Blacklist-CN"
+
+[project.scripts]
+aibuy-mcp = "aibuy_public_mcp_server:main"

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "aibuy": {
+      "type": "http",
+      "url": "https://mcp.aibuy.top/v1"
+    }
+  }
+}
