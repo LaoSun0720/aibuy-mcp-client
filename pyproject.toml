@@ -4,13 +4,13 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "aibuy-mcp"
-version = "1.2.0"
-description = "AIBuy MCP Server & Client Kit: real-time AI subscription price comparison, API relay benchmarks, AI tools search, and anti-scam verification."
+version = "1.3.0"
+description = "AIBuy MCP Server & Client Kit: full-site AI subscription price comparison, Paofu channel rates, unified Omnibox search, anti-scam verification, and supply-demand matching."
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
 authors = [{ name = "AIBuy", email = "support@aibuy.top" }]
-keywords = ["mcp", "mcp-server", "fastmcp", "ai-pricing", "chatgpt", "claude", "cursor", "gemini", "anti-scam"]
+keywords = ["mcp", "mcp-server", "fastmcp", "ai-pricing", "chatgpt", "claude", "cursor", "gemini", "anti-scam", "sub2api", "newapi"]
 dependencies = [
     "mcp>=1.2.0",
 ]
