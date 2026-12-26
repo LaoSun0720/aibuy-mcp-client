@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![MCP Transport](https://img.shields.io/badge/MCP-Streamable_HTTP_%7C_stdio-0284c7)](https://mcp.aibuy.top/download)
 [![OAuth 2.1](https://img.shields.io/badge/Auth-OAuth_2.1_%2B_PKCE_%7C_Zero--Auth_stdio-16a34a)](https://mcp.aibuy.top/v1)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-laosun0720-aibuy-mcp-client-39e22fb9/badge.svg)](https://www.tensorblock.co/mcp/servers/github-laosun0720-aibuy-mcp-client-39e22fb9)
+
 
 **AIBuy MCP** connects Claude Code, Codex CLI, Cursor, Windsurf, and other Model Context Protocol (MCP) clients to [AIBuy (aibuy.top)](https://aibuy.top) — a real-time Chinese AI subscription price comparison engine (61 active specs across ChatGPT Plus/Pro, Claude Pro/Max, Cursor, Gemini, Grok, Codex), upstream API relay & channel rate tracker, 480+ AI tools directory, and community anti-scam blacklist.
 
