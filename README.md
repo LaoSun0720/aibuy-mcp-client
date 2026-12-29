@@ -4,13 +4,14 @@
 [![MCP Transport](https://img.shields.io/badge/MCP-Streamable_HTTP_%7C_stdio-0284c7)](https://mcp.aibuy.top/download)
 [![OAuth 2.1](https://img.shields.io/badge/Auth-OAuth_2.1_%2B_PKCE_%7C_Zero--Auth_stdio-16a34a)](https://mcp.aibuy.top/v1)
 [![Tools](https://img.shields.io/badge/Tools-102_Full--Site_Read_%26_Write-7c3aed)](https://mcp.aibuy.top/)
+[![LaoSun0720/aibuy-mcp-client MCP server](https://glama.ai/mcp/servers/LaoSun0720/aibuy-mcp-client/badges/score.svg)](https://glama.ai/mcp/servers/LaoSun0720/aibuy-mcp-client)
 
-**AIBuy MCP** connects Claude Code, Claude Desktop, Codex CLI, Cursor, Windsurf, ChatGPT, and any Model Context Protocol (MCP) client to [AIBuy (aibuy.top)](https://aibuy.top) — allowing AI agents to operate **every user-facing feature of AIBuy without opening a browser**, just like the official GitHub MCP: Google-style cross-module Omnibox search, 61-spec AI subscription price comparison, 24+ upstream Paofu (`跑付`) pools & voting, supply-and-demand matching posts, 480+ AI tools, model verification reports, anti-scam blacklist submissions & checks, cross-module likes/bookmarks/comments, direct messaging (with edit history), and 27 full-text Markdown procurement guides.
+**AIBuy MCP** connects Claude Code, Claude Desktop, Codex CLI, Cursor, Windsurf, ChatGPT, and any Model Context Protocol (MCP) client to [AIBuy (aibuy.top)](https://aibuy.top) — allowing AI agents to operate **every user-facing feature of AIBuy without opening a browser**, just like the official GitHub MCP: Google-style cross-module Omnibox search, 89-spec AI subscription price comparison, 24+ upstream Paofu (`跑付`) pools & voting, supply-and-demand matching posts, 520+ AI tools, model verification reports, anti-scam blacklist submissions & checks, cross-module likes/bookmarks/comments, direct messaging (with edit history), and 33 full-text Markdown procurement guides.
 
 Two connection modes are provided in this repository:
 
 1. **Hosted Remote MCP Server (`https://mcp.aibuy.top/v1`)** — Streamable HTTP transport with **OAuth 2.1 + Dynamic Client Registration (RFC 7591) + PKCE (`S256`)**, providing **102 official tools** across 14 fine-grained permission groups (full read + write control over the entire platform, with safe public read scopes pre-selected and write/DM/security scopes opt-in on the browser consent screen).
-2. **Open-Source Local `stdio` MCP Server ([`aibuy_public_mcp_server.py`](aibuy_public_mcp_server.py))** — MIT-licensed Python `FastMCP` server providing **6 read-only tools** over AIBuy's 6-hour denoised public snapshot and 27 technical procurement guides. **No API key or login required.**
+2. **Open-Source Local `stdio` MCP Server ([`aibuy_public_mcp_server.py`](aibuy_public_mcp_server.py))** — MIT-licensed Python `FastMCP` server providing **6 read-only tools** over AIBuy's 6-hour denoised public snapshot and 33 technical procurement guides. **No API key or login required.**
 
 ---
 
@@ -81,7 +82,7 @@ claude mcp add aibuy-public -- uv run --with mcp python3 /path/to/aibuy_public_m
   - `aibuy_get_engage_summary`, `aibuy_set_engage_reaction` (`like`/`dislike`/`bookmark` on `price`, `tool`, `paofu`, `risk`), `aibuy_list_engage_bookmarks`, `aibuy_list_engage_comments`, `aibuy_add_engage_comment`, `aibuy_like_engage_comment`, `aibuy_delete_engage_comment`.
 - **Supply & Demand Matching Board (`posts:*`, `comments:*`, `assistance:*`)**:
   - `aibuy_list_posts`, `aibuy_get_post`, `aibuy_list_my_posts`, `aibuy_create_post`, `aibuy_update_post`, `aibuy_withdraw_post`, `aibuy_close_post`, `aibuy_mark_post_fulfilled`, `aibuy_bump_post`, `aibuy_list_comments`, `aibuy_add_comment`, `aibuy_delete_comment`, `aibuy_set_post_like`, `aibuy_set_post_bookmark`, `aibuy_create_contact_assistance_request`.
-- **480+ AI Tools, 27 Full-Text Guides & Model Authenticity Reports (`resources:read`, `favorites:*`, `submissions:*`, `account:read`)**:
+- **480+ AI Tools, 33 Full-Text Guides & Model Authenticity Reports (`resources:read`, `favorites:*`, `submissions:*`, `account:read`)**:
   - `aibuy_list_categories`, `aibuy_search_resources`, `aibuy_list_favorites`, `aibuy_add_favorite`, `aibuy_remove_favorite`, `aibuy_submit_resource`, `aibuy_list_guides`, `aibuy_get_guide` (full Markdown + tables + FAQs), `aibuy_list_model_check_history`, `aibuy_get_model_check_report`.
 - **Anti-Scam Risk Blacklist & Disputes (`risk:read`, `risk:write`, `risk:delete`)**:
   - `aibuy_list_risk_reports`, `aibuy_get_risk_report`, `aibuy_create_risk_report`, `aibuy_update_risk_report`, `aibuy_delete_risk_report`, `aibuy_get_risk_report_extras`, `aibuy_set_risk_report_extra`, `aibuy_create_risk_dispute`, `aibuy_list_my_risk_disputes`.
@@ -92,12 +93,12 @@ claude mcp add aibuy-public -- uv run --with mcp python3 /path/to/aibuy_public_m
 
 | Tool Name | Description |
 | :--- | :--- |
-| `aibuy_search_clean_prices` | Search denoised floor prices (`cleanMinPrice`), median prices, stock counts, and lowest merchants across 61 AI subscription & account specs. |
+| `aibuy_search_clean_prices` | Search denoised floor prices (`cleanMinPrice`), median prices, stock counts, and lowest merchants across 89 AI subscription & account specs. |
 | `aibuy_get_daily_top_deals` | Get top active AI subscription specs ranked by merchant coverage and denoised floor price. |
 | `aibuy_list_relay_channels` | Query upstream AI API relay / channel (`跑付`) rate cards, USD settlement tiers, and community stability votes. |
 | `aibuy_search_scam_blacklist` | Search verified historical AI merchant & API relay scam reports by domain, merchant name, WeChat, QQ, or Telegram handle. |
 | `aibuy_search_matching_posts` | Search recent AI API token, enterprise channel, and GPU compute supply-and-demand listings. |
-| `aibuy_list_buying_guides` | Search 27 static technical buying guides ([`aibuy.top/guides/`](https://aibuy.top/guides/)). |
+| `aibuy_list_buying_guides` | Search 33 technical & daily live-price buying guides ([`aibuy.top/guides/`](https://aibuy.top/guides/)). |
 
 ---
 
@@ -115,6 +116,15 @@ claude mcp add aibuy-public -- uv run --with mcp python3 /path/to/aibuy_public_m
 
 ---
 
+---
+
+## Try Online on Glama (MCP Directory & Inspector)
+
+You can inspect **AIBuy MCP** on the [Glama MCP Server Directory](https://glama.ai/mcp/servers/LaoSun0720/aibuy-mcp-client) ([all MCP servers](https://glama.ai/mcp/servers)) before installing locally:
+
+- Browse all exposed tool schemas, parameters, and quality score at [glama.ai/mcp/servers/LaoSun0720/aibuy-mcp-client](https://glama.ai/mcp/servers/LaoSun0720/aibuy-mcp-client)
+- Test tool calls interactively in your browser using the [Glama MCP Inspector](https://glama.ai/mcp/inspector)
+
 ## Security & Privacy (安全与隐私)
 
 - **Zero Plain-Text Credentials**: Hosted connections authenticate via RFC 8414 / RFC 9728 OAuth 2.1 metadata discovery, Dynamic Client Registration, and PKCE (`S256`). Access tokens are scoped per capability and can be revoked anytime from your AIBuy account security console.
@@ -125,6 +135,6 @@ claude mcp add aibuy-public -- uv run --with mcp python3 /path/to/aibuy_public_m
 
 - **AIBuy Web Platform**: https://aibuy.top
 - **MCP Portal & Client Downloads**: https://mcp.aibuy.top/download
-- **27 AI Subscription & API Procurement Guides**: https://aibuy.top/guides/
+- **33 AI Subscription & Daily Live-Price Guides**: https://aibuy.top/guides/
 - **6-Hour Auto-Synced Open Dataset**: https://github.com/LaoSun0720/AI-Price-And-Blacklist-CN
 - **LLM Corpus**: https://aibuy.top/llms.txt · https://aibuy.top/llms-full.txt
