@@ -74,7 +74,7 @@ def search_clean_prices_impl(query: str = "", category: str = "", limit: int = 1
             "availableCount": sp.get("availableCount"),
             "cleanLowestMerchant": sp.get("cleanLowestMerchant"),
             "syncedAt": sp.get("syncedAt") or snap.get("updatedAt"),
-            "shareUrl": sp.get("shareUrl") or sp.get("url") or (f"https://aibuy.top/share/price/{sp.get('id')}" if sp.get("id") else "https://aibuy.top/?view=deals"),
+            "shareUrl": sp.get("shareUrl") or sp.get("url") or (f"https://aibuy.top/share/price/{sp.get('id')}" if sp.get("id") else "https://aibuy.top/deals"),
         })
     return {
         "updatedAt": snap.get("updatedAt") or snap.get("generatedAt"),
@@ -92,7 +92,7 @@ def get_daily_top_deals_impl(limit: int = 20) -> dict[str, Any]:
     return {
         "updatedAt": snap.get("updatedAt") or snap.get("generatedAt"),
         "count": min(len(specs), lim),
-        "dealsUrl": "https://aibuy.top/?view=deals",
+        "dealsUrl": "https://aibuy.top/deals",
         "items": [
             {
                 "name": s.get("name"),
@@ -122,7 +122,7 @@ def list_relay_channels_impl(model: str = "", limit: int = 25) -> dict[str, Any]
     return {
         "updatedAt": snap.get("updatedAt") or snap.get("generatedAt"),
         "totalMatched": len(out),
-        "boardUrl": "https://aibuy.top/?view=paofu",
+        "boardUrl": "https://aibuy.top/paofu",
         "items": out[:lim],
     }
 
@@ -135,7 +135,7 @@ def search_scam_blacklist_impl(query: str = "", limit: int = 15) -> dict[str, An
     return {
         "updatedAt": snap.get("updatedAt") or snap.get("generatedAt"),
         "totalMatched": len(out),
-        "riskBoardUrl": "https://aibuy.top/?view=risk",
+        "riskBoardUrl": "https://aibuy.top/risk",
         "disclaimer": "Community-submitted historical risk records; no match does not guarantee merchant safety.",
         "items": out[:lim],
     }
@@ -156,7 +156,7 @@ def search_matching_posts_impl(query: str = "", post_type: str = "", limit: int 
     return {
         "updatedAt": snap.get("updatedAt") or snap.get("generatedAt"),
         "totalMatched": len(out),
-        "matchingBoardUrl": "https://aibuy.top/?view=matching",
+        "matchingBoardUrl": "https://aibuy.top/",
         "items": out[:lim],
     }
 
